@@ -7,7 +7,7 @@ Run `npm install`
 
 ## Development server
 
-Run `npm start` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files. This uses the project's local Angular CLI, so a global `ng` install is not required.
+Run `npm start` to start the Netlify development server. Navigate to `http://localhost:8888/`. This serves the Angular app and Netlify Functions together, so requests to `/.netlify/functions/*` work locally. The application will automatically reload as you change any of the source files.
 
 ## Code scaffolding
 
